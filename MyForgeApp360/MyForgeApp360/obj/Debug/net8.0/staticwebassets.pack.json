@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Mila\\source\\repos\\MyForgeApp360\\MyForgeApp360\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Mila\\source\\repos\\MyForgeApp360\\MyForgeApp360\\wwwroot\\main.css",
+      "PackagePath": "staticwebassets\\main.css"
+    },
+    {
+      "Id": "C:\\Users\\Mila\\source\\repos\\MyForgeApp360\\MyForgeApp360\\wwwroot\\main.js",
+      "PackagePath": "staticwebassets\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\Mila\\source\\repos\\MyForgeApp360\\MyForgeApp360\\wwwroot\\sidebar.js",
+      "PackagePath": "staticwebassets\\sidebar.js"
+    },
+    {
+      "Id": "C:\\Users\\Mila\\source\\repos\\MyForgeApp360\\MyForgeApp360\\wwwroot\\viewer.js",
+      "PackagePath": "staticwebassets\\viewer.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MyForgeApp360.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MyForgeApp360.props",
+      "PackagePath": "build\\MyForgeApp360.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MyForgeApp360.props",
+      "PackagePath": "buildMultiTargeting\\MyForgeApp360.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MyForgeApp360.props",
+      "PackagePath": "buildTransitive\\MyForgeApp360.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

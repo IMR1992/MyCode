@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>Command MyComand</Text>
+    <Description>Some description for MyComand</Description>
+    <Assembly>MyComand.dll</Assembly>
+    <FullClassName>MyComand.Command</FullClassName>
+    <ClientId>6aae7868-e352-4fe8-a050-9549dcae3768</ClientId>
+    <VendorId>com.typepad.thebuildingcoder</VendorId>
+    <VendorDescription>The Building Coder, http://thebuildingcoder.typepad.com</VendorDescription>
+  </AddIn>
+  <AddIn Type="Application">
+    <Name>Application MyComand</Name>
+    <Assembly>MyComand.dll</Assembly>
+    <FullClassName>MyComand.App</FullClassName>
+    <ClientId>801442af-470b-455c-a481-95ed6a86a3ea</ClientId>
+    <VendorId>com.typepad.thebuildingcoder</VendorId>
+    <VendorDescription>The Building Coder, http://thebuildingcoder.typepad.com</VendorDescription>
+  </AddIn>
+</RevitAddIns>
